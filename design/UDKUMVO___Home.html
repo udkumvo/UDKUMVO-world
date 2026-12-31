@@ -1,0 +1,542 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UDKUMVO — Home</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="00e8fde68c6e4558===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'world-art': '#E86A58',
+        'world-graphics': '#4FD1C5',
+        'world-studio': '#E5B95C',
+        'world-cinema': '#E05263',
+        'world-3d': '#7C9BFF',
+        'world-comics': '#FB923C',
+        'world-ai': '#9F7AEA',
+        'light-primary': '#002F99',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2247B8',
+        'light-on-primary-container': '#B4C2FF',
+        'light-secondary': '#AA3343',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FC717E',
+        'light-on-secondary-container': '#70021D',
+        'light-tertiary': '#692400',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#8F3400',
+        'light-on-tertiary-container': '#FFB394',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B20',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#DAD9E0',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3FA',
+        'light-surface-container': '#EEEDF4',
+        'light-surface-container-high': '#E9E7EE',
+        'light-surface-container-highest': '#E3E1E9',
+        'light-on-surface': '#1A1B20',
+        'light-surface-variant': '#E0E1F2',
+        'light-on-surface-variant': '#444653',
+        'light-outline': '#747685',
+        'light-outline-variant': '#C4C5D5',
+        'light-inverse-surface': '#2F3035',
+        'light-inverse-on-surface': '#F1F0F7',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002681',
+        'dark-primary-container': '#2247B8',
+        'dark-on-primary-container': '#B4C2FF',
+        'dark-secondary': '#FFB3B6',
+        'dark-on-secondary': '#68001A',
+        'dark-secondary-container': '#8C1C2F',
+        'dark-on-secondary-container': '#FF9DA3',
+        'dark-tertiary': '#FFB597',
+        'dark-on-tertiary': '#591D00',
+        'dark-tertiary-container': '#8F3400',
+        'dark-on-tertiary-container': '#FFB394',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121318',
+        'dark-on-background': '#E3E1E9',
+        'dark-surface': '#121318',
+        'dark-surface-dim': '#121318',
+        'dark-surface-bright': '#38393E',
+        'dark-surface-container-lowest': '#0D0E13',
+        'dark-surface-container-low': '#1A1B20',
+        'dark-surface-container': '#1E1F24',
+        'dark-surface-container-high': '#292A2F',
+        'dark-surface-container-highest': '#34343A',
+        'dark-on-surface': '#E3E1E9',
+        'dark-surface-variant': '#444653',
+        'dark-on-surface-variant': '#C4C5D5',
+        'dark-outline': '#8E909F',
+        'dark-outline-variant': '#444653',
+        'dark-inverse-surface': '#E3E1E9',
+        'dark-inverse-on-surface': '#2F3035',
+        'dark-inverse-primary': '#3355C6',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '420ms',
+        'portal-reveal': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'portal-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'portal-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased transition-colors duration-state-change">
+  <div class="min-h-screen flex flex-col bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface">
+
+    <!-- Global App Shell Header -->
+    <header class="sticky top-0 z-30 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin h-16 flex items-center justify-between gap-gutter-sm sm:gap-gutter-md">
+        <a href="#top" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCjgmkLaHhgCRx9Nd6X5CMVSW1tkZ3Y412opPeHZPU0FhIAcyH2-7pSqImulrYvX1wiETFsfvATczq1aWpDMgDDQr-L1j5hOmfvPZ35NjWjf1T4GcNnBRBnioB0lvdEJq1gyQ0jIBnr3RrrkpjtSgoK6uVie2m5VFbEBebTQG7MD8rlHDKSFlxS6C2ekE_Ib7G2VDsyntz2DAv_dLTqv2mZONcSIueBen_WVlnOj74s0AUmKACDmLTmIK3n" alt="UDKUMVO logo" class="w-8 h-8 rounded-full object-cover border border-light-outline-variant dark:border-dark-outline-variant shrink-0" data-stitch-original-src="d7d2594a5ea02e7d===../../uploads/image-71f2b0.png">
+          <span class="font-display text-headline-md text-light-on-surface dark:text-dark-on-surface tracking-tight" data-design-text-token="headline-md">UDKUMVO</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#worlds" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">Worlds</a>
+          <a href="#shop" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Shop</a>
+          <a href="#courses" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Courses</a>
+          <a href="#comics" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Comics</a>
+          <a href="#commissions" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Commissions</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-xs sm:gap-gutter-sm shrink-0">
+          <!-- Dark / Bright Mode Switch -->
+          <div class="inline-flex items-center rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low p-0.5 sm:p-gutter-xs" role="group" aria-label="Theme mode selector">
+            <button id="btn-dark" type="button" onclick="setTheme(&#39;dark&#39;)" aria-pressed="true" aria-label="Dark mode" title="Dark mode" class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">dark_mode</span>
+            </button>
+            <button id="btn-bright" type="button" onclick="setTheme(&#39;light&#39;)" aria-pressed="false" aria-label="Bright mode" title="Bright mode" class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">light_mode</span>
+            </button>
+          </div>
+
+          <!-- Manual Currency Switch -->
+          <div class="inline-flex items-center rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low p-0.5 sm:p-gutter-xs" role="group" aria-label="Currency selector">
+            <button id="btn-bdt" type="button" onclick="setCurrency(&#39;BDT&#39;)" class="px-1.5 sm:px-gutter-sm py-gutter-xs rounded-full font-mono text-label-sm bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary transition-colors duration-state-change" data-design-text-token="label-sm">BDT</button>
+            <button id="btn-usd" type="button" onclick="setCurrency(&#39;USD&#39;)" class="px-1.5 sm:px-gutter-sm py-gutter-xs rounded-full font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change" data-design-text-token="label-sm">USD</button>
+          </div>
+
+          <a href="#account" class="hidden sm:inline-flex items-center px-gutter-md py-gutter-sm rounded-full font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Account</a>
+
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open shopping cart (0 items)" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary">
+            <span class="material-symbols-outlined text-title-md">shopping_bag</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Full-Screen Showreel Hero -->
+      <section class="relative overflow-hidden bg-dark-surface-container-lowest border-b border-dark-outline-variant">
+        <div class="relative min-h-[560px] lg:min-h-[680px] flex items-end">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBTI0f7OoO48fCo7DTk81-JHM1bl_f5CdKLKIWntljhsZaqY0exeCw0u1sbLINT8X-yS7DLoNfHBHW9ka1vVH3X65LsYELWfjP3O7Eyno6SQh4bxtbSwhYzMIw7z1JR748ZNOz3c6S5ieY9ClZt1qVkEtNmJVdsN4gzKW49dKejbHRTMoNiC8nkm9eHBlEuHAO9DNXmzxKuedHrJku5rO6ITin2c_352Ih0d8BKfwJTRvm6m0N2kAylmVFc1tQ" alt="UDKUMVO emblem on dark cinematic studio backdrop" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="d462116b4dfc5af1===../../images/hero_logo_backdrop.jpg">
+          <div class="absolute inset-0 bg-gradient-to-r from-dark-surface via-dark-surface/95 to-dark-surface/90 md:via-dark-surface/85 md:to-dark-surface/30"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-surface via-dark-surface/60 md:via-transparent to-dark-surface/50"></div>
+
+          <div class="relative z-10 max-w-7xl w-full mx-auto px-page-margin py-section">
+            <div class="max-w-2xl flex flex-col gap-gutter-lg">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="inline-block w-2 h-2 rounded-full bg-dark-primary" aria-hidden="true"></span>
+                <span class="font-mono text-label-sm text-dark-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Showreel 2026 · Placeholder Poster</span>
+              </div>
+
+              <!-- COMPONENT: typography-display -->
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance">Seven creative worlds, one independent house.</h1>
+
+              <!-- COMPONENT: typography-body -->
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">Portfolio, prints, downloadable assets, original comics, courses, and client commissions — built for buyers in Bangladesh and abroad.</p>
+
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+                <!-- COMPONENT: button-with-icon -->
+                <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="openShowreelModal()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary active:scale-[0.98]">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_arrow</span>
+                  <span data-design-text-token="label-lg">Watch showreel</span>
+                </button>
+
+                <!-- COMPONENT: button-secondary -->
+                <a href="#worlds" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary">
+                  <span data-design-text-token="label-lg">Enter the worlds</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seven World Portals -->
+      <section id="worlds" class="max-w-7xl mx-auto px-page-margin py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">The Seven Portals</span>
+            <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="display-md">Choose a world</h2>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">
+            Each discipline has its own space and accent while sharing one account and one cart.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+          <!-- World 1: Art -->
+          <a href="#world-art" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col justify-between overflow-hidden rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-portal-reveal ease-portal-reveal hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary">
+            <div class="aspect-video w-full overflow-hidden bg-light-surface-container-high dark:bg-dark-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA9S2XhNOKQOahbNrBSv8X621YeqLX1urSOCCJPO8MV8WeosAbP5TKWyH2Cxi-tufYMqP9r5x_DSH3yazVnX4g4VkxvpSJOesiitjxhu3-M7jSfRn7aOBI01-Z5Slx4qOQNuPSMJ3ccHSBOMsuf3x0tkqOLRMPPNoDEv0Z7ZlN-amgqdbJHDqJZcZ7nRQb0Qg_LJtDJ-fENdwR8qi-4IB6zdheuhxqhAaDPLG1Nzjt52J3N6vY" alt="UDKUMVO Art impasto brushwork preview" class="w-full h-full object-cover transition-transform duration-portal-reveal ease-portal-reveal group-hover:scale-[1.03]" loading="lazy" data-stitch-original-src="6fea4f56a8e969e2===../../images/portal_art.jpg">
+            </div>
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <header class="flex items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="inline-block w-2 h-2 rounded-full bg-world-art" aria-hidden="true"></span>
+                  <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-world-art uppercase tracking-wider" data-design-text-token="label-sm">Art</span>
+                </div>
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </header>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">UDKUMVO Art</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">Artwork gallery and fine art prints.</p>
+              </div>
+            </div>
+          </a>
+
+          <!-- World 2: Graphics -->
+          <a href="#world-graphics" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col justify-between p-gutter-lg rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-portal-reveal ease-portal-reveal hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary">
+            <header class="flex items-center justify-between gap-gutter-md mb-gutter-xl">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="inline-block w-2 h-2 rounded-full bg-world-graphics" aria-hidden="true"></span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-world-graphics uppercase tracking-wider" data-design-text-token="label-sm">Graphics</span>
+              </div>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">UDKUMVO Graphics</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">Design work, merch, downloadable assets, and design commissions.</p>
+            </div>
+          </a>
+
+          <!-- World 3: Studio -->
+          <a href="#world-studio" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col justify-between p-gutter-lg rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-portal-reveal ease-portal-reveal hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary">
+            <header class="flex items-center justify-between gap-gutter-md mb-gutter-xl">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="inline-block w-2 h-2 rounded-full bg-world-studio" aria-hidden="true"></span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-world-studio uppercase tracking-wider" data-design-text-token="label-sm">Studio</span>
+              </div>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">UDKUMVO Studio</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">Client services, creative direction, and production projects.</p>
+            </div>
+          </a>
+
+          <!-- World 4: Cinema -->
+          <a href="#world-cinema" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col justify-between p-gutter-lg rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-portal-reveal ease-portal-reveal hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary">
+            <header class="flex items-center justify-between gap-gutter-md mb-gutter-xl">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="inline-block w-2 h-2 rounded-full bg-world-cinema" aria-hidden="true"></span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-world-cinema uppercase tracking-wider" data-design-text-token="label-sm">Cinema</span>
+              </div>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">UDKUMVO Cinema</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">Films and video work presented through a curated showreel.</p>
+            </div>
+          </a>
+
+          <!-- World 5: 3D -->
+          <a href="#world-3d" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col justify-between overflow-hidden rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-portal-reveal ease-portal-reveal hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary">
+            <div class="aspect-video w-full overflow-hidden bg-light-surface-container-high dark:bg-dark-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC1ZdFPggYR5T7J8yQDKWkLwgXID3izhN9peu2EYrb6_DSWbryY98JvYas3AVjm2OG9QMmRdSi5GZ4ti-yYTqIaO5yaZAdI2w0pndmoAktV_CbLL-XwKb1LKqjCgJlFHCOex_H4NdszEUm96V6yWFhyn4tlJfM9QMDiNGQiRLZUNuWvtqTRtgZfeWCrPG90OjiN7WTu6_TyblumoELZN1kRRn5HCyjwsDeeUiRLFLl60c0y" alt="UDKUMVO 3D obsidian monolith render preview" class="w-full h-full object-cover transition-transform duration-portal-reveal ease-portal-reveal group-hover:scale-[1.03]" loading="lazy" data-stitch-original-src="c3a93651325f995b===../../images/portal_3d.jpg">
+            </div>
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <header class="flex items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="inline-block w-2 h-2 rounded-full bg-world-3d" aria-hidden="true"></span>
+                  <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-world-3d uppercase tracking-wider" data-design-text-token="label-sm">3D</span>
+                </div>
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </header>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">UDKUMVO 3D</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">Renders, downloadable 3D models, and spatial commissions.</p>
+              </div>
+            </div>
+          </a>
+
+          <!-- World 6: Comics -->
+          <a href="#world-comics" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col justify-between p-gutter-lg rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-portal-reveal ease-portal-reveal hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary">
+            <header class="flex items-center justify-between gap-gutter-md mb-gutter-xl">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="inline-block w-2 h-2 rounded-full bg-world-comics" aria-hidden="true"></span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-world-comics uppercase tracking-wider" data-design-text-token="label-sm">Comics</span>
+              </div>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">UDKUMVO Comics</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">Original comic series, page-by-page reader, and free preview chapters.</p>
+            </div>
+          </a>
+
+          <!-- World 7: AI (Coming soon) -->
+          <div aria-disabled="true" class="md:col-span-2 lg:col-span-3 flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg p-gutter-lg rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant opacity-85">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="inline-block w-2 h-2 rounded-full bg-world-ai" aria-hidden="true"></span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-world-ai uppercase tracking-wider" data-design-text-token="label-sm">AI</span>
+              </div>
+              <h3 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">UDKUMVO AI</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">AI experiments, workflows, and tutorials — opening in a future release.</p>
+            </div>
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="self-start md:self-center inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant font-mono text-label-sm">
+              <span data-design-text-token="label-sm">Coming soon</span>
+            </span>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Featured Placeholders & Commissions -->
+      <section id="commissions" class="border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest">
+        <div class="max-w-7xl mx-auto px-page-margin py-section">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Portfolio &amp; Services</span>
+              <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="display-md">Featured slots &amp; commissions</h2>
+            </div>
+            <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Placeholder slots · No invented work</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col overflow-hidden rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+              <div class="aspect-video w-full bg-light-surface-container-high dark:bg-dark-surface-container-high flex items-center justify-center border-b border-light-outline-variant dark:border-dark-outline-variant">
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">PLACEHOLDER · PROJECT 01</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Portfolio slot</h3>
+                  <p class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Admin-managed · Phase 1</p>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">Publish real case studies, stills, and credits from the Admin panel.</p>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col overflow-hidden rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+              <div class="aspect-video w-full bg-light-surface-container-high dark:bg-dark-surface-container-high flex items-center justify-center border-b border-light-outline-variant dark:border-dark-outline-variant">
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">PLACEHOLDER · STORE ITEM</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Print or asset slot</h3>
+                  <p class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">Sample price · <span class="currency-value" data-bdt="৳1,200" data-usd="$12">৳1,200</span></p>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">Digital downloads serve globally; physical prints ship within Bangladesh.</p>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+              <div class="flex flex-col gap-gutter-sm">
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Client commissions</h3>
+                  <p class="font-mono text-label-sm text-light-primary dark:text-dark-primary tabular-nums" data-design-text-token="label-sm">Starting range · <span class="currency-value" data-bdt="৳15,000+" data-usd="$150+">৳15,000+</span></p>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">Available across Graphics, Studio, and 3D. Submit a brief with reference files and track status in your account.</p>
+              </div>
+              <footer class="flex items-center justify-between gap-gutter-md pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">BD &amp; International</span>
+                <button type="button" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-transform duration-state-change hover:opacity-90">
+                  <span data-design-text-token="label-lg">Start request</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-display text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">UDKUMVO</span>
+          <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">One account · One cart · English (Bangla-ready)</span>
+        </div>
+        <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#about" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface" data-design-text-token="body-md">About</a>
+          <a href="#contact" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface" data-design-text-token="body-md">Contact</a>
+          <a href="#privacy" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface" data-design-text-token="body-md">Privacy</a>
+          <a href="#terms" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface" data-design-text-token="body-md">Terms</a>
+          <a href="#refunds" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface" data-design-text-token="body-md">Refunds</a>
+        </nav>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Showreel Modal (Placeholder) -->
+  <div id="showreel-modal" hidden class="fixed inset-0 z-50 flex items-center justify-center p-page-margin bg-dark-surface/90">
+    <div role="dialog" aria-modal="true" aria-labelledby="showreel-title" class="w-full max-w-3xl rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+      <header class="flex items-center justify-between px-gutter-lg py-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant">
+        <h2 id="showreel-title" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">UDKUMVO Cinema — Showreel</h2>
+        <button type="button" onclick="closeShowreelModal()" aria-label="Close showreel" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high">
+          <span class="material-symbols-outlined text-title-md">close</span>
+        </button>
+      </header>
+      <div class="aspect-video w-full bg-dark-surface-container-lowest flex flex-col items-center justify-center gap-gutter-sm p-gutter-xl text-center">
+        <span class="material-symbols-outlined text-display-md text-world-cinema" aria-hidden="true">movie</span>
+        <p class="font-body text-body-lg text-dark-on-surface" data-design-text-token="body-lg">Showreel video embed placeholder</p>
+        <p class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Connect hosted video stream in Phase 1</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function setTheme(mode) {
+      var html = document.documentElement;
+      var darkBtn = document.getElementById('btn-dark');
+      var brightBtn = document.getElementById('btn-bright');
+      var activeCls = 'inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full font-mono text-label-sm bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary transition-colors duration-state-change';
+      var inactiveCls = 'inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change';
+
+      if (mode === 'light') {
+        html.classList.remove('dark');
+        brightBtn.className = activeCls;
+        brightBtn.setAttribute('aria-pressed', 'true');
+        darkBtn.className = inactiveCls;
+        darkBtn.setAttribute('aria-pressed', 'false');
+      } else {
+        html.classList.add('dark');
+        darkBtn.className = activeCls;
+        darkBtn.setAttribute('aria-pressed', 'true');
+        brightBtn.className = inactiveCls;
+        brightBtn.setAttribute('aria-pressed', 'false');
+      }
+
+      try {
+        localStorage.setItem('udkumvo-theme', mode);
+      } catch (e) {}
+    }
+
+    function setCurrency(currency) {
+      var bdtBtn = document.getElementById('btn-bdt');
+      var usdBtn = document.getElementById('btn-usd');
+      var activeCls = 'px-gutter-sm py-gutter-xs rounded-full font-mono text-label-sm bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary transition-colors duration-state-change';
+      var inactiveCls = 'px-gutter-sm py-gutter-xs rounded-full font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change';
+      if (currency === 'BDT') {
+        bdtBtn.className = activeCls;
+        usdBtn.className = inactiveCls;
+      } else {
+        usdBtn.className = activeCls;
+        bdtBtn.className = inactiveCls;
+      }
+      var els = document.querySelectorAll('.currency-value');
+      els.forEach(function (el) {
+        el.textContent = currency === 'BDT' ? el.getAttribute('data-bdt') : el.getAttribute('data-usd');
+      });
+    }
+
+    function openShowreelModal() {
+      document.getElementById('showreel-modal').removeAttribute('hidden');
+    }
+    function closeShowreelModal() {
+      document.getElementById('showreel-modal').setAttribute('hidden', '');
+    }
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeShowreelModal();
+    });
+
+    (function initTheme() {
+      try {
+        var saved = localStorage.getItem('udkumvo-theme');
+        if (saved === 'light' || saved === 'dark') setTheme(saved);
+      } catch (e) {}
+    })();
+  </script>
+
+
+</body></html>

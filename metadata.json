@@ -1,0 +1,6 @@
+{
+  "name": "UDKUMVO",
+  "description": "Seven creative worlds, one independent house — portfolio, prints, downloadable assets, original comics, courses, and client commissions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
